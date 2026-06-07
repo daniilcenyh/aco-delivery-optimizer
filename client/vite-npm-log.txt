@@ -1,0 +1,18 @@
+﻿node.exe : npm verbose cli C:\Program Files\nodejs\node.exe C:\Users\danii\AppData\Roaming\npm\node_modules\npm\bin\npm
+-cli.js
+C:\Program Files\nodejs\npm.ps1:29 знак:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm verbose cli...\bin\npm-cli.js:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm info using npm@11.5.2
+npm info using node@v22.15.0
+npm verbose title npm run dev
+npm verbose argv "run" "dev" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\danii\AppData\Local\npm-cache\_logs\2026-06-04T23_49_25_330Z-
+npm verbose logfile C:\Users\danii\AppData\Local\npm-cache\_logs\2026-06-04T23_49_25_330Z-debug-0.log
+
+> client@0.0.0 dev
+> vite
+
